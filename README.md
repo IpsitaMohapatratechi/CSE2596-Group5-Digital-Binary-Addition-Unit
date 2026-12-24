@@ -11,7 +11,7 @@ A combinational **1-Bit Digital Binary Addition Unit (Full Adder)** designed in 
 
 ## Video Demonstration
 
-> **YouTube Demo Link:** `[https://youtu.be/X1eCz-k45kU?si=Kh75D9ATCskBqSuT]`  
+> **YouTube Demo Link:** [https://youtu.be/X1eCz-k45kU?si=Kh75D9ATCskBqSuT]  
 
 ---
 
